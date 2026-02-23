@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: f4f4f4;
+}
+.form-content {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 20px;
+}
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.form-group {
+    display: flex;
+    margin-top: 20px;
+    flex-direction: column;
+}
+input, select, textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 12px;
+}
+input:hover
+select:hover
+textarea:hover {
+    border-color: #0073ff;
+}
+input:focus
+select:focus
+textarea:focus {
+    border-color: #0073ff;
+}
+button {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #0073ff;
+    color: #fff;
+    font-size: 15px;
+}
+button:hover {
+    background-color: #0057b3d7;
+}
